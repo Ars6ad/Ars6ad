@@ -48,4 +48,4 @@ Right now I’m working on **[PROMPT-WARS-EXE-2](https://github.com/Ars6ad/PROMP
 
 ---
 
-<sub>Creative Developer</sub>
+<sub></sub>
