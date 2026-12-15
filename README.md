@@ -1,5 +1,7 @@
 <p align="center">
-  <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer over an animated emerald and lime background" src="./assets/hero-green-motion.gif" />
+  <a href="./assets/green-loop-source.mp4">
+    <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer over an animated emerald and lime background" src="./assets/hero-green-gemini.gif" />
+  </a>
 </p>
 
 [GitHub](https://github.com/Ars6ad)
