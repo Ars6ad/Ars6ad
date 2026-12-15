@@ -1,6 +1,6 @@
 <p align="center">
   <a href="./assets/green-loop-source.mp4">
-    <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer over an animated emerald and lime background" src="./assets/hero-green-gemini.gif" />
+    <img width="100%" alt="Arshad Kasim Vali Dudekula — AI/ML Undergraduate over an animated emerald and lime background" src="./assets/hero-green-aiml.gif" />
   </a>
 </p>
 
