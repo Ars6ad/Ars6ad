@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer over a softly diffused Sakura pink circular texture" src="./assets/hero-sakura-type.png" />
+  <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer over an animated emerald and lime background" src="./assets/hero-green-motion.gif" />
 </p>
 
 [GitHub](https://github.com/Ars6ad)
