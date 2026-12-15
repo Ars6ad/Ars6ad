@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer" src="./assets/hero.svg" />
+  <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer; animated lime ticker and blinking cursor" src="./assets/hero.gif" />
 </p>
 
 [GitHub](https://github.com/Ars6ad)
