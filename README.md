@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer over an animated emerald and teal gradient" src="./assets/hero.gif" />
+  <img width="100%" alt="Arshad Kasim Vali Dudekula — Creative Developer over an animated emerald and teal gradient" src="./assets/hero-emerald.gif" />
 </p>
 
 [GitHub](https://github.com/Ars6ad)
